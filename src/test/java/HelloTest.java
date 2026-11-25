@@ -21,8 +21,12 @@ public class HelloTest {
         String expectedOutput =
                 "Hello DevOps!\n" +
                 "DVP Week 11 CI/CD Pipeline\n" +
-                "Build successfully completed using Maven!\n";
+                "Build successfully completed using Maven!";
 
-        assertEquals(expectedOutput, output.toString());
+        String actualOutput = output.toString()
+                .replace("\r\n", "\n")
+                .trim();
+
+        assertEquals(expectedOutput, actualOutput);
     }
 }
