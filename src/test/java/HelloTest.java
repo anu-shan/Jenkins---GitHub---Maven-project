@@ -22,6 +22,7 @@ public class HelloTest {
                 "Hello DevOps!\n" +
                 "DVP Week 11 CI/CD Pipeline\n" +
                 "Build successfully completed using Maven!";
+                "Webhook Testing";
 
         String actualOutput = output.toString()
                 .replace("\r\n", "\n")
